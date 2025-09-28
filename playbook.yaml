@@ -1,0 +1,10 @@
+- name: playbook
+  hosts: managedhostGroup
+  tasks:
+    - name: pinging my demo hosts
+      ping:
+
+    - name: print hello tinkal
+      debug:
+        msg: "Tinkal kumar"
+

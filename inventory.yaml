@@ -1,0 +1,8 @@
+managedhostGroup:
+  hosts:
+    managedhost1:
+      ansible_host: 172.31.27.221
+   managedhost2:
+     ansible_host: 172.31.23.105
+   managedhost3:
+     ansible_host: 172.31.21.164
